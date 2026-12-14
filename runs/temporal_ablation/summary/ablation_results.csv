@@ -1,0 +1,5 @@
+num_frames,seed,weights,mAP50,mAP50_95,mAP25,precision,recall,f1,pd_3px,pd_5px,fa_per_frame_3px,mean_center_err_px,params_M,latency_ms,fps
+1,42,/home/yoav.zilka/spatio_temporal/runs/temporal_ablation/T1_seed42/weights/best.pt,0.698346,0.376431,0.747270,0.872517,0.597506,0.709287,0.617914,0.619048,0.066893,0.412718,2.589747,0.723343,1382.469445
+3,42,/home/yoav.zilka/spatio_temporal/runs/temporal_ablation/T3_seed42/weights/best.pt,0.856946,0.462355,0.898938,0.894207,0.804989,0.847255,0.829932,0.829932,0.070295,0.384993,2.590035,0.929178,1076.220595
+5,42,/home/yoav.zilka/spatio_temporal/runs/temporal_ablation/T5_seed42/weights/best.pt,0.867180,0.481666,0.917761,0.907574,0.801587,0.851294,0.844671,0.844671,0.038549,0.380807,2.590323,0.664784,1504.248543
+7,42,/home/yoav.zilka/spatio_temporal/runs/temporal_ablation/T7_seed42/weights/best.pt,0.888443,0.475003,0.935056,0.950798,0.810658,0.875153,0.833333,0.834467,0.019274,0.368573,2.590611,0.662966,1508.373703

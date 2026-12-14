@@ -1,0 +1,22 @@
+# Dataset (excluded from git; place EuroFighter_YOLO/ at repo root to reproduce)
+EuroFighter_YOLO/
+EuroFighter_YOLO.tar.gz
+
+# Base pretrained weights (auto-downloaded by Ultralytics)
+yolo11n.pt
+yolov8n.pt
+
+# Temporary / smoke-test runs & cluster logs
+runs/smoke_test/
+logs/
+*.cache
+condaenv.*.requirements.txt
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+Thumbs.db

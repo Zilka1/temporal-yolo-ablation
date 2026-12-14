@@ -1,0 +1,19 @@
+name: temporal_yolo
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=1.26,<2.2
+  - matplotlib>=3.8
+  - pyyaml>=6.0
+  - pillow>=10.0
+  - pip:
+      # Installs PyTorch with CUDA 12.4 wheels (compatible with CUDA 12.x+ drivers).
+      # If your cluster uses an older driver (e.g., CUDA 11.8), change cu124 -> cu118.
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - torch>=2.4.0
+      - torchvision>=0.19.0
+      - ultralytics>=8.3.0
+      - opencv-python-headless>=4.8.0
