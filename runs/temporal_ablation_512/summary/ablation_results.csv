@@ -1,0 +1,5 @@
+num_frames,seed,weights,mAP50,mAP50_95,mAP25,precision,recall,f1,pd_3px,pd_5px,fa_per_frame_3px,mean_center_err_px,params_M,latency_ms,fps
+1,42,/home/guy.nahum/spatio_temporal/temporal-yolo-ablation/runs/temporal_ablation_512/T1_seed42/weights/best.pt,0.708786,0.529379,0.732907,0.890110,0.642857,0.746544,0.658730,0.659864,0.063492,0.274619,2.589747,0.993103,1006.945194
+3,42,/home/guy.nahum/spatio_temporal/temporal-yolo-ablation/runs/temporal_ablation_512/T3_seed42/weights/best.pt,0.902338,0.672733,0.923886,0.952625,0.843537,0.894768,0.858277,0.858277,0.027211,0.259920,2.590035,1.181407,846.448667
+5,42,/home/guy.nahum/spatio_temporal/temporal-yolo-ablation/runs/temporal_ablation_512/T5_seed42/weights/best.pt,0.872253,0.662598,0.894645,0.964578,0.802721,0.876238,0.816327,0.817460,0.015873,0.250900,2.590323,1.130717,884.394304
+7,42,/home/guy.nahum/spatio_temporal/temporal-yolo-ablation/runs/temporal_ablation_512/T7_seed42/weights/best.pt,0.887844,0.669293,0.912089,0.952756,0.823129,0.883212,0.842404,0.842404,0.021542,0.256137,2.590611,1.163516,859.463560
